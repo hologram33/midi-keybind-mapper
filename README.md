@@ -1,0 +1,48 @@
+# MKM v1.0 - MIDI Keybind Mapper
+
+A Windows desktop app that maps incoming MIDI notes to keyboard or mouse inputs for PC games. It has been tested with an MPS-850 electronic drum kit using MIDI to USB. It is intended to work with other MIDI input devices that Windows recognizes, but compatibility with other devices has not yet been verified.
+
+**Release:** v1.0 feature set  
+**Platform:** Windows 10/11  
+**Project status:** initial release; game compatibility depends on how each game handles simulated input
+
+## v1.0 features
+
+- Enumerate available MIDI input devices and connect/disconnect from a selected device
+- Receive MIDI Note On events from a connected MIDI input device
+- Add and remove mapping rows
+- Record/reassign a MIDI note until recording is stopped
+- Capture one keyboard key per capture action
+- Send keyboard scan-code input using Win32 `SendInput`, with `keybd_event` as a fallback
+- Capture and send standard mouse actions:
+  - Left, right, middle, and side buttons 4/5
+  - Vertical wheel up/down and horizontal wheel left/right
+- Choose an output mode per mapping:
+  - **Tap:** press then release after the configured duration (0–5000 ms; 0 is sent as a 1 ms minimum tap)
+  - **Toggle:** first hit activates the output; the next hit releases it (duration is ignored)
+- Configure duration separately for each mapping.
+- See MIDI activity through per-row LEDs; a Toggle LED stays lit while its output is active
+- Active Toggle outputs are released when the app closes
+- Save/load mappings, output type, mouse action, mode, and duration using `config.json`
+- English and Romanian UI
+
+## Technology
+
+- **C# / .NET 8** - application language and runtime
+- **WPF** - desktop UI
+- **NAudio.Midi 2.2.1** - MIDI input and device enumeration
+- **Win32 APIs** - keyboard/mouse input injection and mouse-button capture
+- **System.Text.Json** - configuration persistence
+
+## Current limitations
+
+- Devices must send MIDI notes to Windows. A standard electric guitar connected through an audio interface sends audio, not MIDI; audio-to-MIDI conversion is not implemented and is planned for a future version. Devices with built-in USB-MIDI should connect directly to PC via USB port
+- Mouse X/Y movement (camera/look movement) is not implemented
+- Only standard mouse buttons and wheel events are supported
+- Virtual Xbox/controller output is not implemented
+- Some games may ignore simulated keyboard/mouse input or require the app and game to run with the same privilege level (must be run as administrator).
+
+## List of tested devices
+
+- MPS-850 electronic drum kit (MIDI to USB)
+
