@@ -1,13 +1,16 @@
-# MKM v1.0 - MIDI Keybind Mapper
+# MKM v1.0.2 - MIDI Keybind Mapper
 
 A Windows desktop app that maps incoming MIDI notes to keyboard or mouse inputs for PC games. It has been tested with an MPS-850 electronic drum kit using MIDI to USB. It is intended to work with other MIDI input devices that Windows recognizes, but compatibility with other devices has not yet been verified.
 
-**Release:** v1.0 feature set  
+**Release:** v1.0.2 feature set  
 **Platform:** Windows 10/11  
-**Project status:** initial release; game compatibility depends on how each game handles simulated input
+**Project status:** game compatibility depends on how each game handles simulated input
 
 ## Download
 Download the latest ZIP from [Releases](https://github.com/hologram33/midi-keybind-mapper/releases/latest), extract it, and run `MidiKeybindMapper.exe` as administrator
+
+## (new) v1.0.2 features
+- fixed the in-app updater so users can download and apply new versions directly from the app
 
 ## v1.0 features
 
@@ -48,4 +51,12 @@ Download the latest ZIP from [Releases](https://github.com/hologram33/midi-keybi
 ## List of tested devices
 
 - MPS-850 electronic drum kit (MIDI to USB)
+
+## List of tested games
+
+- Kingdom Hearts 1
+- Elden Ring
+- Geometry Dash
+
+**Note:** in the listed games, only basic movement and attacks have been tested so far; controls still need refinement and additional features
 
