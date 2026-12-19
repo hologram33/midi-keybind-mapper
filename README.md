@@ -6,6 +6,9 @@ A Windows desktop app that maps incoming MIDI notes to keyboard or mouse inputs 
 **Platform:** Windows 10/11  
 **Project status:** initial release; game compatibility depends on how each game handles simulated input
 
+## Download
+Download the latest ZIP from [Releases](https://github.com/hologram33/midi-keybind-mapper/releases/latest), extract it, and run `MidiKeybindMapper.exe` as administrator
+
 ## v1.0 features
 
 - Enumerate available MIDI input devices and connect/disconnect from a selected device
