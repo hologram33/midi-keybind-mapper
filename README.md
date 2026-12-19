@@ -50,7 +50,10 @@ Download the latest ZIP from [Releases](https://github.com/hologram33/midi-keybi
 
 ## List of tested devices
 
-- MPS-850 electronic drum kit (MIDI to USB)
+- MPS-850 electronic drum kit
+- KORG PA600 keyboard
+
+**Note:** the listed devices were connected directly to the PC using a USB Type-B to Type-A cable for MIDI
 
 ## List of tested games
 
